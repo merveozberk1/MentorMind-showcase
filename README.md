@@ -103,9 +103,14 @@ Analizden çıkan zayıf konulara göre öğrenci için **haftalık çalışma p
 
 - **Anonim veri.** Dış yapay zekâ servisine öğrencinin adı, numarası, okulu, e-postası, telefonu, veli bilgisi ya da tek tek cevapları **gönderilmez**. Yalnızca "S1, D1, K1" gibi etiketli ders/konu adları ve doğru-yanlış-boş sayıları gider. Öğrenci "Yapay zekâya hangi veri gidiyor?" bağlantısından bunu kendisi görebilir.
 - **Sayılar doğrulanır.** Modelin yazdığı her sayının, atıf yaptığı verideki bir sayı olması zorunludur. Uydurulmuş ya da yanlış sayı içeren plan reddedilir.
-- **Yedek plan.** Model yanıt vermez ya da doğrulamadan geçemezse sistem kurallarla çalışan yedek koça geçer; öğrenci plansız kalmaz. *(Bu sayfadaki görüntüler yedek koçla alınmıştır; gerçek model bağlıyken metinler daha kişiselleşir.)*
+- **Yedek plan.** Model yanıt vermez ya da doğrulamadan geçemezse sistem kurallarla çalışan yedek koça geçer; öğrenci plansız kalmaz. *(Görüntülerdeki planlar gerçek modelle (Claude Haiku 5.5) üretilmiştir; plan kartındaki rozet hangi modelin yazdığını gösterir.)*
 - **İnsan onayı.** Plan, öğrenci ya da öğretmen onaylamadan başlamaz.
 - **Etki ölçümü.** Sonraki sınav ya da karne geldiğinde "planladığın konuda ilerleme oldu mu?" bilgisi hesaplanır ve plana işlenir.
+
+<div align="center">
+<img src="images/ai-hangi-veri-gidiyor.png" alt="Yapay zekâya hangi veri gidiyor?" width="760">
+<br><sub>Şeffaflık: öğrenci ve veli, dış servise ne gittiğini ve ne gitmediğini kendisi görür</sub>
+</div>
 
 <div align="center">
 <img src="images/ai-plan-ogrenci.png" alt="Öğrencinin plan ekranı" width="760">
