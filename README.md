@@ -40,6 +40,7 @@ MentorMind bu boşluğu kapatır:
 - Sınav sonuçlarını ve yayıncı karnelerini **tek yüklemeyle** içeri alır,
 - **konu bazında** analiz eder, tekrar eden eksikleri bulur,
 - öğrenciye **kişisel bir haftalık çalışma planı** önerir ve planın işe yarayıp yaramadığını sonraki sınavlarda **ölçer**,
+- her sınıfın kendi gün ve saatine göre **tüm kurumun ders programını tek tuşla** çıkarıp öğretmenlere atar,
 - ders programını, birebir ders taleplerini, duyuruları ve bildirimleri aynı yerden yönetir.
 
 ## Kimler kullanır?
@@ -142,6 +143,9 @@ Analizden çıkan zayıf konulara göre öğrenci için **haftalık çalışma p
 ---
 
 ## 4. Ders programı sihirbazı
+
+> ### Tek tuşla tüm kurumun ders programı
+> Her sınıfın **kendi eğitim günleri ve saatleri** vardır (örn. 8. sınıflar hafta içi 16:00–20:00, 5. sınıflar hafta sonu 10:00–16:00). Yönetici bu saatleri, her dersin haftalık ders sayısını ve öğretmenleri bir kez girer; **tek bir tuşla** tüm sınıfların ve tüm öğretmenlerin haftalık programı birlikte yerleştirilir. Öğretmenler derslerine otomatik atanır, kimse iki yerde olmaz. Yönetici taslağı inceler, beğenmezse başka bir seçenek üretir; beğenirse tek tuşla yayınlar ve herkese bildirim gider. Elle tek tek saat ve öğretmen girmek gerekmez.
 
 Ders programını tek tek saat ve öğretmen girerek hazırlamak zahmetli. Sihirbaz bunu adım adım, seçerek yapar:
 
